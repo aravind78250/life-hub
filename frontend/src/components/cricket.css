@@ -1,0 +1,32 @@
+.card.cricket {
+  background: rgba(16, 38, 43, 0.82);
+  border-color: rgba(45, 212, 191, 0.28);
+  max-height: 640px;
+  overflow-y: auto;
+}
+.card.cricket::-webkit-scrollbar { width: 8px; }
+.card.cricket::-webkit-scrollbar-thumb { background: rgba(45, 212, 191, 0.3); border-radius: 8px; }
+
+.cricket-title {
+  position: sticky;
+  top: -22px;
+  margin: -22px -22px 6px;
+  padding: 20px 22px 10px;
+  background: rgb(16, 38, 43);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1;
+}
+.cricket-title h2 { margin: 0; }
+
+.match { border-top: 1px solid rgba(45, 212, 191, 0.2); padding: 13px 0; }
+.match-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.match-name { font-weight: 600; margin-bottom: 6px; line-height: 1.35; }
+.score-line { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; padding: 2px 0; }
+.score-line span { color: var(--muted); text-transform: capitalize; }
+
+.badge { font-size: 12px; font-weight: 700; padding: 2px 10px; border-radius: 999px; }
+.badge.live { background: #ff3d62; color: #fff; }
+.badge.upcoming { background: rgba(255, 255, 255, 0.12); color: var(--ink); }
+.badge.finished { background: rgba(45, 212, 191, 0.16); color: #7fe9d8; }

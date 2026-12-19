@@ -1,0 +1,28 @@
+.card.gold {
+  background:
+    linear-gradient(145deg, rgba(255, 180, 84, 0.24), rgba(255, 107, 70, 0.07)),
+    var(--glass);
+  border-color: rgba(255, 180, 84, 0.3);
+}
+.gold-title { display: flex; justify-content: space-between; align-items: center; }
+.gold-title h2 { margin-bottom: 4px; }
+
+.gold-main { padding: 12px 0 16px; }
+.gold-big {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 2rem + 2vw, 3.7rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: #ffd98a;
+  background: linear-gradient(90deg, #ffe7a8, #ffb454);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.up { color: var(--up); font-weight: 600; margin-top: 6px; }
+.down { color: var(--danger); font-weight: 600; margin-top: 6px; }
+
+.gold-table { width: 100%; border-collapse: collapse; margin: 6px 0 10px; }
+.gold-table td { padding: 10px 0; border-top: 1px solid rgba(255, 180, 84, 0.2); }
+.gold-table td:last-child { text-align: right; font-weight: 700; }

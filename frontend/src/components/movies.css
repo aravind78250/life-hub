@@ -1,0 +1,43 @@
+.card.movies {
+  background:
+    linear-gradient(145deg, rgba(255, 107, 154, 0.16), rgba(139, 108, 255, 0.08)),
+    var(--glass);
+  border-color: rgba(255, 107, 154, 0.28);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px 14px;
+}
+.card.movies > * { grid-column: 1 / -1; margin-bottom: 0; }
+.card.movies > h2 { margin-bottom: 2px; }
+.card.movies > form { max-width: 520px; }
+.card.movies > .movie-row { grid-column: auto; }
+
+.movie-row {
+  display: flex; gap: 12px; align-items: center; padding: 10px;
+  background: var(--glass); border: 1px solid var(--line); border-radius: 16px;
+  cursor: pointer; transition: transform 0.12s, background 0.15s;
+}
+.movie-row:hover { transform: translateY(-2px); background: var(--glass-strong); }
+.movie-row img, .no-poster {
+  width: 54px; height: 78px; object-fit: cover; border-radius: 9px; flex-shrink: 0;
+  background: var(--field); font-size: 11px; color: var(--muted);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+}
+
+.movie-detail { background: rgba(20, 15, 36, 0.6); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+.movie-head { display: flex; gap: 18px; margin-bottom: 12px; }
+.movie-head img { width: 120px; border-radius: 12px; align-self: flex-start; }
+.movie-head h3 { font-size: 1.5rem; margin-bottom: 8px; }
+.imdb { font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: #ff9fbe; }
+.imdb small { font-family: var(--font-body); font-size: 0.85rem; font-weight: 400; color: var(--muted); }
+.back { color: #ff9fbe; padding: 0; margin-bottom: 10px; }
+.movie-detail h4 { margin: 18px 0 6px; font-size: 1.05rem; }
+
+.review { border-left: 3px solid var(--rose); padding: 4px 0 4px 12px; margin-top: 12px; }
+.review p { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+.review .pill { margin-left: 8px; background: rgba(255, 107, 154, 0.18); color: #ff9fbe; }
+
+@media (max-width: 520px) {
+  .movie-head { flex-direction: column; }
+  .movie-head img { width: 100px; }
+}
