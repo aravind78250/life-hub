@@ -4,8 +4,7 @@ A personal dashboard that puts tasks, notes, live gold rates, cricket scores and
 
 Built with **FastAPI, React and MySQL**.
 
-<!-- Add a screenshot of the Home page here -->
-![Home](docs/screenshots/home.png)
+
 
 ## Features
 
