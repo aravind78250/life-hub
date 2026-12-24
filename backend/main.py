@@ -25,6 +25,8 @@ for url in os.getenv("FRONTEND_URL", "").split(","):
     if url:
         origins.append(url)
 
+print("CORS origins:", origins)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
