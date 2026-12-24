@@ -46,3 +46,8 @@ app.include_router(cricket.router)
 @app.get("/")
 def health():
     return {"status": "ok"}
+
+
+@app.get("/")
+def health():
+    return {"status": "ok", "allowed_origins": origins}
