@@ -25,11 +25,12 @@ for url in os.getenv("FRONTEND_URL", "").split(","):
     if url:
         origins.append(url)
 
-print("CORS origins:", origins)
+print("CORS origins:", origins, flush=True)
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
+    allow_origin_regex=r"https://life-hub[a-z0-9-]*\.vercel\.app",
     allow_methods=["*"],
     allow_headers=["*"],
 )
